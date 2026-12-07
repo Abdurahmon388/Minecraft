@@ -1,0 +1,6 @@
+{
+  "name": "VoxelCraft 3D",
+  "description": "A complete single-file 3D Minecraft voxel sandbox with infinite procedural biomes, tools, TNT physics, Day/Night cycle, minimap, and Survival/Creative modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
